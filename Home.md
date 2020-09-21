@@ -4,7 +4,7 @@ A collection of references, tips, tricks and pointer for integrating Keycloak wi
 
 ## Identity Providers (IdPs)
 
-* Login.gov
+* [Login.gov](/GeoPlatform/keycloak-integration-howto/wiki/Login.gov)
 * gp-oauth (Legacy GeoPlatform.gov)
 
 ## Clients
