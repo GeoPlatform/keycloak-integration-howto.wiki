@@ -6,3 +6,5 @@ There is a compatibility issues (as of June 2020) between Keycloak and Login.gov
 
 A single login.gov application cannot be set up to handle both IAL1 and IAL3 logins.  The solution is to set up two separate Login.gov applications and then configure these are separate IdPs in Keycloak.  Use Keycloak Mappers to handle the difference response claims as needed.
 
+![Login.gov IAL dropdown in application configuration](https://github.com/GeoPlatform/keycloak-integration-howto/raw/master/wiki-content/images/ial-dropdown.png)
+
